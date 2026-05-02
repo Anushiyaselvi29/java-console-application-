@@ -1,0 +1,16 @@
+========================================
+STUDENT PROFILE - STU1001
+========================================
+Name: Anushiya Selvi
+Email: anushiya@gmail.com
+Phone: 987654321
+Field of Interest: Engineering
+Education: B.E
+Experience: 2 years
+Joined Date: 04/04/2026
+Last Login: 09/04/2026
+Total Logins: 11
+Total Coins: 30
+Total Assessments: 3
+Total Badges: 4
+========================================

@@ -1,0 +1,143 @@
+========================================
+ASSESSMENTS DATA
+========================================
+Total Assessments: 7
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+========================================
+Assessment #1
+========================================
+Date: 04/04/2026
+Student: Anushiya Selvi (ID: STU1001)
+Career: Software Developer
+Field: IT
+
+Scores:
+  Aptitude Score: 93/100
+  Interest Score: 93/100
+  Skill Score: 80/100
+  Total Score: 88/100
+
+Recommendation: STRONGLY RECOMMENDED
+========================================
+
+========================================
+Assessment #2
+========================================
+Date: 06/04/2026
+Student: Manasha (ID: STU1002)
+Career: Doctor (MBBS)
+Field: Medical
+
+Scores:
+  Aptitude Score: 80/100
+  Interest Score: 80/100
+  Skill Score: 73/100
+  Total Score: 77/100
+
+Recommendation: RECOMMENDED
+========================================
+
+========================================
+Assessment #3
+========================================
+Date: 06/04/2026
+Student: Anushiya Selvi (ID: STU1001)
+Career: Data Scientist
+Field: IT
+
+Scores:
+  Aptitude Score: 86/100
+  Interest Score: 80/100
+  Skill Score: 80/100
+  Total Score: 82/100
+
+Recommendation: STRONGLY RECOMMENDED
+========================================
+
+========================================
+Assessment #4
+========================================
+Date: 06/04/2026
+Student: Deva (ID: STU1003)
+Career: Nurse
+Field: Medical
+
+Scores:
+  Aptitude Score: 73/100
+  Interest Score: 326/100
+  Skill Score: 66/100
+  Total Score: 155/100
+
+Recommendation: STRONGLY RECOMMENDED
+========================================
+
+========================================
+Assessment #5
+========================================
+Date: 07/04/2026
+Student: Deva (ID: STU1003)
+Career: Data Scientist
+Field: IT
+
+Scores:
+  Aptitude Score: 93/100
+  Interest Score: 80/100
+  Skill Score: 60/100
+  Total Score: 77/100
+
+Recommendation: RECOMMENDED
+========================================
+
+========================================
+Assessment #6
+========================================
+Date: 08/04/2026
+Student: Anushiya Selvi (ID: STU1001)
+Career: Data Scientist
+Field: IT
+
+Scores:
+  Aptitude Score: 80/100
+  Interest Score: 60/100
+  Skill Score: 80/100
+  Total Score: 73/100
+
+Recommendation: RECOMMENDED
+========================================
+
+========================================
+Assessment #7
+========================================
+Date: 09/04/2026
+Student: Afrose (ID: STU1004)
+Career: College Professor
+Field: Education
+
+Scores:
+  Aptitude Score: 60/100
+  Interest Score: 80/100
+  Skill Score: 66/100
+  Total Score: 68/100
+
+Recommendation: RECOMMENDED
+========================================
+
+
+========================================
+ASSESSMENT STATISTICS
+========================================
+Most Popular Careers:
+  Software Developer: 1 assessments
+  Data Scientist: 3 assessments
+  Doctor (MBBS): 1 assessments
+  Nurse: 1 assessments
+  College Professor: 1 assessments
+
+Assessments by Field:
+  Education: 1 assessments
+  Medical: 2 assessments
+  IT: 4 assessments
+
+Average Score: 88/100

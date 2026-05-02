@@ -1,0 +1,4 @@
+[09/04/2026 11:03:03] +100 coins: Welcome Bonus | Balance: 100 coins
+   Student: Afrose (ID: STU1004)
+[09/04/2026 11:05:03] +20 coins: Completed Assessment | Balance: 120 coins
+   Student: Afrose (ID: STU1004)

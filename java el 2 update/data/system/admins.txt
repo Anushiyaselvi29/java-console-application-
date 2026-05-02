@@ -1,0 +1,16 @@
+========================================
+ADMINS DATA
+========================================
+Total Admins: 1
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+----------------------------------------
+Admin ID: 101
+Name: System Admin
+Email: admin@system.com
+Phone: 9876543210
+Department: Career Services
+Designation: Head Admin
+----------------------------------------
+

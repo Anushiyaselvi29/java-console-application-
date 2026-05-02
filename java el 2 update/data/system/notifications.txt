@@ -1,0 +1,231 @@
+========================================
+NOTIFICATIONS DATA
+========================================
+Total Notifications: 28
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+----------------------------------------
+Notification ID: 1
+Student ID: 1001
+Message: Welcome to Career Guidance System!
+Type: WELCOME
+Date: 04/04/2026 14:47
+----------------------------------------
+
+----------------------------------------
+Notification ID: 2
+Student ID: 1001
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 04/04/2026 14:48
+----------------------------------------
+
+----------------------------------------
+Notification ID: 3
+Student ID: 1001
+Message: Assessment completed for Software Developer
+Type: ASSESSMENT
+Date: 04/04/2026 14:48
+----------------------------------------
+
+----------------------------------------
+Notification ID: 4
+Student ID: 1001
+Message: Purchased Learning Path
+Type: PURCHASE
+Date: 04/04/2026 14:52
+----------------------------------------
+
+----------------------------------------
+Notification ID: 5
+Student ID: 1002
+Message: Welcome to Career Guidance System!
+Type: WELCOME
+Date: 06/04/2026 14:16
+----------------------------------------
+
+----------------------------------------
+Notification ID: 6
+Student ID: 1002
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 14:18
+----------------------------------------
+
+----------------------------------------
+Notification ID: 7
+Student ID: 1002
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 14:18
+----------------------------------------
+
+----------------------------------------
+Notification ID: 8
+Student ID: 1002
+Message: Assessment completed for Doctor (MBBS)
+Type: ASSESSMENT
+Date: 06/04/2026 14:18
+----------------------------------------
+
+----------------------------------------
+Notification ID: 9
+Student ID: 1002
+Message: Purchased Learning Path
+Type: PURCHASE
+Date: 06/04/2026 14:20
+----------------------------------------
+
+----------------------------------------
+Notification ID: 10
+Student ID: 1001
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 14:38
+----------------------------------------
+
+----------------------------------------
+Notification ID: 11
+Student ID: 1001
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 14:38
+----------------------------------------
+
+----------------------------------------
+Notification ID: 12
+Student ID: 1001
+Message: Assessment completed for Data Scientist
+Type: ASSESSMENT
+Date: 06/04/2026 14:38
+----------------------------------------
+
+----------------------------------------
+Notification ID: 13
+Student ID: 1001
+Message: Purchased Learning Path
+Type: PURCHASE
+Date: 06/04/2026 14:43
+----------------------------------------
+
+----------------------------------------
+Notification ID: 14
+Student ID: 1003
+Message: Welcome to Career Guidance System!
+Type: WELCOME
+Date: 06/04/2026 21:21
+----------------------------------------
+
+----------------------------------------
+Notification ID: 15
+Student ID: 1003
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 21:23
+----------------------------------------
+
+----------------------------------------
+Notification ID: 16
+Student ID: 1003
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 21:23
+----------------------------------------
+
+----------------------------------------
+Notification ID: 17
+Student ID: 1003
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 21:23
+----------------------------------------
+
+----------------------------------------
+Notification ID: 18
+Student ID: 1003
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 06/04/2026 21:23
+----------------------------------------
+
+----------------------------------------
+Notification ID: 19
+Student ID: 1003
+Message: Assessment completed for Nurse
+Type: ASSESSMENT
+Date: 06/04/2026 21:23
+----------------------------------------
+
+----------------------------------------
+Notification ID: 20
+Student ID: 1003
+Message: Assessment completed for Data Scientist
+Type: ASSESSMENT
+Date: 07/04/2026 15:59
+----------------------------------------
+
+----------------------------------------
+Notification ID: 21
+Student ID: 1001
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 08/04/2026 13:43
+----------------------------------------
+
+----------------------------------------
+Notification ID: 22
+Student ID: 1001
+Message: Assessment completed for Data Scientist
+Type: ASSESSMENT
+Date: 08/04/2026 13:43
+----------------------------------------
+
+----------------------------------------
+Notification ID: 23
+Student ID: 1004
+Message: Welcome to Career Guidance System!
+Type: WELCOME
+Date: 09/04/2026 11:03
+----------------------------------------
+
+----------------------------------------
+Notification ID: 24
+Student ID: 1004
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 09/04/2026 11:05
+----------------------------------------
+
+----------------------------------------
+Notification ID: 25
+Student ID: 1004
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 09/04/2026 11:05
+----------------------------------------
+
+----------------------------------------
+Notification ID: 26
+Student ID: 1004
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 09/04/2026 11:05
+----------------------------------------
+
+----------------------------------------
+Notification ID: 27
+Student ID: 1004
+Message: You earned the CAREER EXPLORER badge!
+Type: BADGE
+Date: 09/04/2026 11:05
+----------------------------------------
+
+----------------------------------------
+Notification ID: 28
+Student ID: 1004
+Message: Assessment completed for College Professor
+Type: ASSESSMENT
+Date: 09/04/2026 11:05
+----------------------------------------
+

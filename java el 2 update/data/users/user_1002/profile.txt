@@ -1,0 +1,16 @@
+========================================
+STUDENT PROFILE - STU1002
+========================================
+Name: Manasha
+Email: man@gmail.com
+Phone: 1234567891
+Field of Interest: MBBS
+Education: MBBS
+Experience: 2 years
+Joined Date: 06/04/2026
+Last Login: 06/04/2026
+Total Logins: 2
+Total Coins: 20
+Total Assessments: 1
+Total Badges: 2
+========================================

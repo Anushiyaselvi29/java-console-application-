@@ -1,0 +1,11 @@
+========================================
+ASSESSMENT #1
+Date: 09/04/2026 11:05:03
+Student: Afrose (ID: STU1004)
+Career: College Professor
+Scores:
+  - Aptitude: 60/100
+  - Interest: 80/100
+  - Skills: 66/100
+Total Score: 68/100
+========================================

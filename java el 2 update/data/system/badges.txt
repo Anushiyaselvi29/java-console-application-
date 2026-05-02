@@ -1,0 +1,203 @@
+========================================
+BADGES DATA
+========================================
+Total Badges: 28
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+----------------------------------------
+Badge ID: 1
+Name: CAREER EXPLORER
+Description: Complete first assessment
+Requirement: 1
+----------------------------------------
+
+----------------------------------------
+Badge ID: 2
+Name: COIN COLLECTOR
+Description: Earn 200 coins
+Requirement: 200
+----------------------------------------
+
+----------------------------------------
+Badge ID: 3
+Name: GAME MASTER
+Description: Complete Level 3 in all games
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 4
+Name: BRAINSTORM CHAMPION
+Description: Master Brainstorm Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 5
+Name: WORD PUZZLE MASTER
+Description: Master Word Puzzle Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 6
+Name: TECH EXPERT
+Description: Master Tech Quiz Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 7
+Name: MEMORY PRO
+Description: Master Memory Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 1
+Name: CAREER EXPLORER
+Description: Complete first assessment
+Requirement: 1
+----------------------------------------
+
+----------------------------------------
+Badge ID: 2
+Name: COIN COLLECTOR
+Description: Earn 200 coins
+Requirement: 200
+----------------------------------------
+
+----------------------------------------
+Badge ID: 3
+Name: GAME MASTER
+Description: Complete Level 3 in all games
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 4
+Name: BRAINSTORM CHAMPION
+Description: Master Brainstorm Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 5
+Name: WORD PUZZLE MASTER
+Description: Master Word Puzzle Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 6
+Name: TECH EXPERT
+Description: Master Tech Quiz Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 7
+Name: MEMORY PRO
+Description: Master Memory Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 1
+Name: CAREER EXPLORER
+Description: Complete first assessment
+Requirement: 1
+----------------------------------------
+
+----------------------------------------
+Badge ID: 2
+Name: COIN COLLECTOR
+Description: Earn 200 coins
+Requirement: 200
+----------------------------------------
+
+----------------------------------------
+Badge ID: 3
+Name: GAME MASTER
+Description: Complete Level 3 in all games
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 4
+Name: BRAINSTORM CHAMPION
+Description: Master Brainstorm Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 5
+Name: WORD PUZZLE MASTER
+Description: Master Word Puzzle Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 6
+Name: TECH EXPERT
+Description: Master Tech Quiz Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 7
+Name: MEMORY PRO
+Description: Master Memory Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 1
+Name: CAREER EXPLORER
+Description: Complete first assessment
+Requirement: 1
+----------------------------------------
+
+----------------------------------------
+Badge ID: 2
+Name: COIN COLLECTOR
+Description: Earn 200 coins
+Requirement: 200
+----------------------------------------
+
+----------------------------------------
+Badge ID: 3
+Name: GAME MASTER
+Description: Complete Level 3 in all games
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 4
+Name: BRAINSTORM CHAMPION
+Description: Master Brainstorm Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 5
+Name: WORD PUZZLE MASTER
+Description: Master Word Puzzle Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 6
+Name: TECH EXPERT
+Description: Master Tech Quiz Game
+Requirement: 3
+----------------------------------------
+
+----------------------------------------
+Badge ID: 7
+Name: MEMORY PRO
+Description: Master Memory Game
+Requirement: 3
+----------------------------------------
+

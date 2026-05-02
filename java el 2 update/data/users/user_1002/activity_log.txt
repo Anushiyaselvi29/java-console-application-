@@ -1,0 +1,10 @@
+[06/04/2026 14:16:54] REGISTERED: New user registered
+   Student: Manasha (ID: STU1002)
+[06/04/2026 14:17:20] LOGIN: Logged into system
+   Student: Manasha (ID: STU1002)
+[06/04/2026 14:18:33] EARNED_COINS: Earned 20 coins from Completed Assessment
+   Student: Manasha (ID: STU1002)
+[06/04/2026 14:18:33] ASSESSMENT: Completed assessment for Doctor (MBBS) with score 77
+   Student: Manasha (ID: STU1002)
+[06/04/2026 14:20:19] PURCHASED: Bought Learning Path for 100 coins
+   Student: Manasha (ID: STU1002)

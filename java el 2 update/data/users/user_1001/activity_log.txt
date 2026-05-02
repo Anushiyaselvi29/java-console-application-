@@ -1,0 +1,66 @@
+[04/04/2026 14:47:13] REGISTERED: New user registered
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:47:33] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:48:30] EARNED_COINS: Earned 20 coins from Completed Assessment
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:48:30] ASSESSMENT: Completed assessment for Software Developer with score 88
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:50:44] EARNED_COINS: Earned 10 coins from Won BRAINSTORM Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:50:44] PLAYED_GAME: Played BRAINSTORM Level 1 and earned 10 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:52:05] PURCHASED: Bought Learning Path for 100 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[04/04/2026 14:56:29] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:08:47] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:38:11] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:38:40] EARNED_COINS: Earned 20 coins from Completed Assessment
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:38:40] ASSESSMENT: Completed assessment for Data Scientist with score 82
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:40:34] EARNED_COINS: Earned 15 coins from Won MEMORY Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:40:34] PLAYED_GAME: Played MEMORY Level 1 and earned 15 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:41:03] EARNED_COINS: Earned 15 coins from Won TECH QUIZ Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:41:03] PLAYED_GAME: Played TECH QUIZ Level 1 and earned 15 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:42:20] EARNED_COINS: Earned 15 coins from Won TECH QUIZ Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:42:20] PLAYED_GAME: Played TECH QUIZ Level 1 and earned 15 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:42:46] EARNED_COINS: Earned 5 coins from Won MEMORY Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:42:46] PLAYED_GAME: Played MEMORY Level 1 and earned 5 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 14:43:10] PURCHASED: Bought Learning Path for 100 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 15:10:29] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 15:26:39] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[06/04/2026 21:19:12] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[07/04/2026 15:59:42] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 13:42:37] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 13:43:41] EARNED_COINS: Earned 20 coins from Completed Assessment
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 13:43:41] ASSESSMENT: Completed assessment for Data Scientist with score 73
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 13:46:21] EARNED_COINS: Earned 5 coins from Won BRAINSTORM Level 1
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 13:46:21] PLAYED_GAME: Played BRAINSTORM Level 1 and earned 5 coins
+   Student: Anushiya Selvi (ID: STU1001)
+[08/04/2026 16:20:00] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[09/04/2026 11:01:52] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)
+[09/04/2026 12:27:07] LOGIN: Logged into system
+   Student: Anushiya Selvi (ID: STU1001)

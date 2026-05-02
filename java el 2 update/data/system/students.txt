@@ -1,0 +1,67 @@
+========================================
+STUDENTS DATA
+========================================
+Total Students: 4
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+----------------------------------------
+Student ID: STU1001
+Name: Anushiya Selvi
+Email: anushiya@gmail.com
+Phone: 987654321
+Field: Engineering
+Education: B.E
+Experience: 2 years
+Coins: 30
+Assessments: 3
+Badges: 4
+Joined Date: 04/04/2026
+Last Login: 09/04/2026
+----------------------------------------
+
+----------------------------------------
+Student ID: STU1002
+Name: Manasha
+Email: man@gmail.com
+Phone: 1234567891
+Field: MBBS
+Education: MBBS
+Experience: 2 years
+Coins: 20
+Assessments: 1
+Badges: 2
+Joined Date: 06/04/2026
+Last Login: 06/04/2026
+----------------------------------------
+
+----------------------------------------
+Student ID: STU1003
+Name: Deva
+Email: deva@gmail.com
+Phone: 123987623
+Field: Medical
+Education: B.Sc Nursing
+Experience: 2 years
+Coins: 120
+Assessments: 2
+Badges: 4
+Joined Date: 06/04/2026
+Last Login: 07/04/2026
+----------------------------------------
+
+----------------------------------------
+Student ID: STU1004
+Name: Afrose
+Email: af@gmail.com
+Phone: 1234567891
+Field: Govt Job
+Education: B.E
+Experience: 1 years
+Coins: 120
+Assessments: 1
+Badges: 4
+Joined Date: 09/04/2026
+Last Login: 09/04/2026
+----------------------------------------
+

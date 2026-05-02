@@ -1,0 +1,41 @@
++========================================+
+|     PERSONALIZED LEARNING PATH        |
++========================================+
+| Student: Anushiya Selvi
+| Field: Engineering
+| Education: B.E
+| Experience: 2 years
+| Generated: 06/04/2026 14:43
++========================================+
+
+RECOMMENDED COURSES:
++----------------------------------------+
+1. Engineering Mathematics (50 hours) - Free
+2. CAD Software (40 hours) - Rs.399
+3. Project Management (35 hours) - Rs.299
+4. Quality Control (30 hours) - Free
+5. Structural Analysis (45 hours) - Rs.499
+
+SKILLS TO DEVELOP:
++----------------------------------------+
+ Core Engineering knowledge
+ Problem-solving abilities
+ Communication skills
+ Team collaboration
+ Project management
+
+8-WEEK LEARNING SCHEDULE:
++----------------------------------------+
+Week 1-2: Foundation & Basics
+Week 3-4: Core Skills Development
+Week 5-6: Advanced Topics
+Week 7-8: Projects & Assessment
+
+NEXT STEPS:
++----------------------------------------+
+1. Enroll in recommended courses
+2. Complete weekly learning goals
+3. Track progress in dashboard
+4. Take assessments to validate learning
+
++========================================+

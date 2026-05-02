@@ -1,0 +1,16 @@
+========================================
+STUDENT PROFILE - STU1003
+========================================
+Name: Deva
+Email: deva@gmail.com
+Phone: 123987623
+Field of Interest: Medical
+Education: B.Sc Nursing
+Experience: 2 years
+Joined Date: 06/04/2026
+Last Login: 20/04/2026
+Total Logins: 4
+Total Coins: 120
+Total Assessments: 2
+Total Badges: 4
+========================================

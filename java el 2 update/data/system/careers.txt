@@ -1,0 +1,294 @@
+========================================
+CAREERS DATA
+========================================
+Total Careers: 27
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+
+========== AGRICULTURE (1 careers) ==========
+
+Career ID: 23
+Name: Agricultural Officer
+Field: Agriculture
+Description: Manage agricultural operations
+Salary: Rs.500000.0/year
+Growth: 8%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== BUSINESS (3 careers) ==========
+
+Career ID: 14
+Name: HR Manager
+Field: Business
+Description: Manage human resources and talent
+Salary: Rs.800000.0/year
+Growth: 10%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 15
+Name: Marketing Manager
+Field: Business
+Description: Develop marketing strategies
+Salary: Rs.900000.0/year
+Growth: 12%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 16
+Name: Finance Manager
+Field: Business
+Description: Manage financial operations
+Salary: Rs.1000000.0/year
+Growth: 10%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== DESIGN (2 careers) ==========
+
+Career ID: 17
+Name: Graphic Designer
+Field: Design
+Description: Create visual designs and artwork
+Salary: Rs.500000.0/year
+Growth: 12%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 18
+Name: UI/UX Designer
+Field: Design
+Description: Design user interfaces and experiences
+Salary: Rs.750000.0/year
+Growth: 15%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== EDUCATION (2 careers) ==========
+
+Career ID: 19
+Name: School Teacher
+Field: Education
+Description: Teach and educate students
+Salary: Rs.400000.0/year
+Growth: 8%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 20
+Name: College Professor
+Field: Education
+Description: Teach at university level
+Salary: Rs.800000.0/year
+Growth: 10%
+Demand: Medium
+Popularity: 1 assessments
+----------------------------------------
+
+
+========== ENGINEERING (3 careers) ==========
+
+Career ID: 11
+Name: Civil Engineer
+Field: Engineering
+Description: Design and supervise infrastructure projects
+Salary: Rs.700000.0/year
+Growth: 12%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 12
+Name: Mechanical Engineer
+Field: Engineering
+Description: Design mechanical systems and devices
+Salary: Rs.650000.0/year
+Growth: 10%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 13
+Name: Electrical Engineer
+Field: Engineering
+Description: Design electrical systems and equipment
+Salary: Rs.700000.0/year
+Growth: 12%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== HOSPITALITY (2 careers) ==========
+
+Career ID: 26
+Name: Chef
+Field: Hospitality
+Description: Prepare and manage food preparation
+Salary: Rs.450000.0/year
+Growth: 10%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 27
+Name: Hotel Manager
+Field: Hospitality
+Description: Manage hotel operations
+Salary: Rs.600000.0/year
+Growth: 10%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== IT (5 careers) ==========
+
+Career ID: 1
+Name: Software Developer
+Field: IT
+Description: Design, develop, and maintain software applications
+Salary: Rs.800000.0/year
+Growth: 15%
+Demand: High
+Popularity: 1 assessments
+----------------------------------------
+Career ID: 2
+Name: Data Scientist
+Field: IT
+Description: Analyze complex data to help organizations make decisions
+Salary: Rs.1200000.0/year
+Growth: 20%
+Demand: Very High
+Popularity: 3 assessments
+----------------------------------------
+Career ID: 3
+Name: Cybersecurity Analyst
+Field: IT
+Description: Protect computer systems and networks from threats
+Salary: Rs.950000.0/year
+Growth: 18%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 4
+Name: Cloud Engineer
+Field: IT
+Description: Design and manage cloud infrastructure
+Salary: Rs.1100000.0/year
+Growth: 22%
+Demand: Very High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 5
+Name: AI/ML Engineer
+Field: IT
+Description: Develop artificial intelligence and machine learning systems
+Salary: Rs.1500000.0/year
+Growth: 25%
+Demand: Very High
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== LAW (2 careers) ==========
+
+Career ID: 21
+Name: Lawyer
+Field: Law
+Description: Provide legal advice and representation
+Salary: Rs.700000.0/year
+Growth: 10%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 22
+Name: Judge
+Field: Law
+Description: Preside over legal cases
+Salary: Rs.1500000.0/year
+Growth: 5%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== MEDIA (1 careers) ==========
+
+Career ID: 24
+Name: Journalist
+Field: Media
+Description: Report and write news stories
+Salary: Rs.450000.0/year
+Growth: 10%
+Demand: Medium
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== MEDICAL (5 careers) ==========
+
+Career ID: 6
+Name: Doctor (MBBS)
+Field: Medical
+Description: Diagnose and treat medical conditions
+Salary: Rs.1200000.0/year
+Growth: 12%
+Demand: High
+Popularity: 1 assessments
+----------------------------------------
+Career ID: 7
+Name: Dentist
+Field: Medical
+Description: Treat dental and oral health issues
+Salary: Rs.900000.0/year
+Growth: 10%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 8
+Name: Nurse
+Field: Medical
+Description: Provide patient care and support
+Salary: Rs.450000.0/year
+Growth: 15%
+Demand: Very High
+Popularity: 1 assessments
+----------------------------------------
+Career ID: 9
+Name: Pharmacist
+Field: Medical
+Description: Dispense medications and advise patients
+Salary: Rs.550000.0/year
+Growth: 12%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+Career ID: 10
+Name: Physiotherapist
+Field: Medical
+Description: Help patients recover from injuries
+Salary: Rs.500000.0/year
+Growth: 14%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+
+
+========== SPORTS (1 careers) ==========
+
+Career ID: 25
+Name: Fitness Trainer
+Field: Sports
+Description: Train people for fitness
+Salary: Rs.400000.0/year
+Growth: 12%
+Demand: High
+Popularity: 0 assessments
+----------------------------------------
+

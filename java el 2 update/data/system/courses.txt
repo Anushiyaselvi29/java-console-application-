@@ -1,0 +1,71 @@
+========================================
+COURSES DATA
+========================================
+Total Courses: 5
+Last Updated: 20/04/2026 21:53:33
+========================================
+
+----------------------------------------
+Course ID: CS101
+Name: Intro to Programming
+Level: Beginner
+Duration: 40 hours
+Price: Rs.0.0
+Skills Required:
+  - Python
+  - Programming
+  - Algorithms
+----------------------------------------
+
+----------------------------------------
+Course ID: WEB101
+Name: Web Development
+Level: Beginner
+Duration: 50 hours
+Price: Rs.299.0
+Skills Required:
+  - HTML
+  - CSS
+  - JavaScript
+  - React
+----------------------------------------
+
+----------------------------------------
+Course ID: MED101
+Name: Introduction to Medicine
+Level: Beginner
+Duration: 60 hours
+Price: Rs.499.0
+Skills Required:
+  - Anatomy
+  - Physiology
+  - Patient Care
+  - Medical Terms
+----------------------------------------
+
+----------------------------------------
+Course ID: BUS101
+Name: Business Fundamentals
+Level: Beginner
+Duration: 45 hours
+Price: Rs.399.0
+Skills Required:
+  - Management
+  - Marketing
+  - Finance
+  - Leadership
+----------------------------------------
+
+----------------------------------------
+Course ID: DES101
+Name: Graphic Design Basics
+Level: Beginner
+Duration: 35 hours
+Price: Rs.299.0
+Skills Required:
+  - Photoshop
+  - Illustrator
+  - Typography
+  - Color Theory
+----------------------------------------
+
